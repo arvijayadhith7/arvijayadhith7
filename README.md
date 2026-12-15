@@ -41,25 +41,25 @@
   <img alt="Projects" src="profile/cards/projects-heading-dark.svg" width="100%" />
 </picture>
 
-<a href="https://github.com/arvijayadhith7"><picture>
+<a href="https://github.com/arvijayadhith7/TRAVEL-PLANNER-AI"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg" />
-  <img alt="project-one" src="profile/cards/project-1-dark.svg" width="49%" />
+  <img alt="TRAVEL-PLANNER-AI" src="profile/cards/project-1-dark.svg" width="49%" />
 </picture></a>
-<a href="https://github.com/arvijayadhith7"><picture>
+<a href="https://github.com/arvijayadhith7/MatAi"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg" />
-  <img alt="project-two" src="profile/cards/project-2-dark.svg" width="49%" />
+  <img alt="MatAi" src="profile/cards/project-2-dark.svg" width="49%" />
 </picture></a>
-<a href="https://github.com/arvijayadhith7"><picture>
+<a href="https://github.com/studiomakije/Makije-Studio"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg" />
-  <img alt="project-three" src="profile/cards/project-3-dark.svg" width="49%" />
+  <img alt="Makije-Studio" src="profile/cards/project-3-dark.svg" width="49%" />
 </picture></a>
-<a href="https://github.com/arvijayadhith7"><picture>
+<a href="https://github.com/arvijayadhith7/Artificial-Unified-Reasoning-Assistant"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg" />
-  <img alt="project-four" src="profile/cards/project-4-dark.svg" width="49%" />
+  <img alt="Artificial-Unified-Reasoning-Assistant" src="profile/cards/project-4-dark.svg" width="49%" />
 </picture></a>
 
 <a href="https://instagram.com/"><picture>

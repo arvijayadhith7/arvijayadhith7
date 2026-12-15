@@ -29,32 +29,32 @@
   ],
   "projects": [
     {
-      "name": "project-one",
-      "url": "https://github.com/arvijayadhith7",
-      "description": "A clean full-stack web application built with modern tooling.",
+      "name": "TRAVEL-PLANNER-AI",
+      "url": "https://github.com/arvijayadhith7/TRAVEL-PLANNER-AI",
+      "description": "AI-powered travel itinerary and trip planning assistant.",
       "language": "TypeScript",
-      "tags": ["nextjs", "typescript", "api"]
+      "tags": ["ai", "travel", "planner"]
     },
     {
-      "name": "project-two",
-      "url": "https://github.com/arvijayadhith7",
-      "description": "Fast CLI utility and automation toolkit for developer workflows.",
-      "language": "JavaScript",
-      "tags": ["nodejs", "cli", "automation"]
-    },
-    {
-      "name": "project-three",
-      "url": "https://github.com/arvijayadhith7",
-      "description": "Data processing pipeline and analytics dashboard.",
+      "name": "MatAi",
+      "url": "https://github.com/arvijayadhith7/MatAi",
+      "description": "Intelligent AI-driven application and automation toolkit.",
       "language": "Python",
-      "tags": ["python", "data", "analytics"]
+      "tags": ["ai", "python", "ml"]
     },
     {
-      "name": "project-four",
-      "url": "https://github.com/arvijayadhith7",
-      "description": "Interactive UI component library with smooth animations.",
+      "name": "Makije-Studio",
+      "url": "https://github.com/studiomakije/Makije-Studio",
+      "description": "Creative studio web platform and interactive experience.",
       "language": "TypeScript",
-      "tags": ["react", "ui", "svg"]
+      "tags": ["studio", "web", "ui"]
+    },
+    {
+      "name": "Artificial-Unified-Reasoning-Assistant",
+      "url": "https://github.com/arvijayadhith7/Artificial-Unified-Reasoning-Assistant",
+      "description": "Unified AI reasoning assistant for multi-step problem solving.",
+      "language": "Python",
+      "tags": ["ai", "reasoning", "assistant"]
     }
   ],
   "links": [
