@@ -1,0 +1,66 @@
+{
+  "username": "arvijayadhith7",
+  "name": "VIJAY",
+  "role": "Full stack developer who builds fast, clean web apps",
+  "location": "India",
+  "about": [
+    { "message": "building an animated SVG GitHub profile", "date": "today" },
+    { "message": "learning systems design and TypeScript patterns", "date": "this week" },
+    { "message": "shipped a full-stack web project", "date": "last month" },
+    { "message": "init: started building software", "date": "2024" }
+  ],
+  "stack": [
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Next.js",
+    "Node.js",
+    "Python",
+    "Tailwind CSS",
+    "PostgreSQL",
+    "Docker",
+    "Git",
+    "Linux",
+    "HTML5",
+    "CSS3",
+    "Vite",
+    "Prisma",
+    "GraphQL"
+  ],
+  "projects": [
+    {
+      "name": "project-one",
+      "url": "https://github.com/arvijayadhith7",
+      "description": "A clean full-stack web application built with modern tooling.",
+      "language": "TypeScript",
+      "tags": ["nextjs", "typescript", "api"]
+    },
+    {
+      "name": "project-two",
+      "url": "https://github.com/arvijayadhith7",
+      "description": "Fast CLI utility and automation toolkit for developer workflows.",
+      "language": "JavaScript",
+      "tags": ["nodejs", "cli", "automation"]
+    },
+    {
+      "name": "project-three",
+      "url": "https://github.com/arvijayadhith7",
+      "description": "Data processing pipeline and analytics dashboard.",
+      "language": "Python",
+      "tags": ["python", "data", "analytics"]
+    },
+    {
+      "name": "project-four",
+      "url": "https://github.com/arvijayadhith7",
+      "description": "Interactive UI component library with smooth animations.",
+      "language": "TypeScript",
+      "tags": ["react", "ui", "svg"]
+    }
+  ],
+  "links": [
+    { "label": "Instagram", "url": "https://instagram.com/", "icon": "instagram" },
+    { "label": "GitHub", "url": "https://github.com/arvijayadhith7", "icon": "github" },
+    { "label": "LinkedIn", "url": "https://linkedin.com/in/", "icon": "linkedin" },
+    { "label": "Email", "url": "mailto:hello@example.com", "icon": "mail" }
+  ]
+}

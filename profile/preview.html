@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>arvijayadhith7 — Profile Cards Preview</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 0; padding: 24px; background: #0d1117; color: #e6edf3; }
+    .toolbar { max-width: 896px; margin: 0 auto 20px; display: flex; gap: 12px; align-items: center; }
+    button { padding: 8px 14px; border-radius: 8px; border: 1px solid #30363d; background: #161b22; color: inherit; cursor: pointer; }
+    .readme { max-width: 896px; margin: 0 auto; display: flex; flex-direction: column; gap: 10px; }
+    .row { display: flex; gap: 10px; flex-wrap: wrap; justify-content: space-between; }
+    .w100 { width: 100%; }
+    .w49 { width: 49%; }
+    .w23 { width: 23.5%; }
+    img { display: block; width: 100%; height: auto; }
+    body.light { background: #ffffff; color: #1f2328; }
+    body.light button { background: #f6f8fa; border-color: #d0d7de; }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <strong>arvijayadhith7</strong>
+    <button onclick="setTheme('dark')">Dark</button>
+    <button onclick="setTheme('light')">Light</button>
+  </div>
+  <div class="readme" id="readme"></div>
+  <script>
+    function setTheme(t) {
+      document.body.className = t === 'light' ? 'light' : '';
+      const r = document.getElementById('readme');
+      r.innerHTML = `
+        <img class="w100" src="cards/header-${t}.svg" />
+        <img class="w100" src="cards/about-${t}.svg" />
+        <img class="w100" src="cards/stack-${t}.svg" />
+        <div class="row">
+          <img class="w49" src="cards/stats-${t}.svg" />
+          <img class="w49" src="cards/languages-${t}.svg" />
+        </div>
+        <img class="w100" src="cards/streak-${t}.svg" />
+        <img class="w100" src="cards/projects-heading-${t}.svg" />
+        <div class="row">
+          <img class="w49" src="cards/project-1-${t}.svg" /><img class="w49" src="cards/project-2-${t}.svg" /><img class="w49" src="cards/project-3-${t}.svg" /><img class="w49" src="cards/project-4-${t}.svg" />
+        </div>
+        <div class="row">
+          <img class="w23" src="cards/link-1-${t}.svg" /><img class="w23" src="cards/link-2-${t}.svg" /><img class="w23" src="cards/link-3-${t}.svg" /><img class="w23" src="cards/link-4-${t}.svg" />
+        </div>
+        <img class="w100" src="cards/footer-${t}.svg" />
+      `;
+    }
+    setTheme('dark');
+  </script>
+</body>
+</html>
