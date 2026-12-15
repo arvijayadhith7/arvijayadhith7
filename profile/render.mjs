@@ -172,18 +172,28 @@ async function loadAvatarGrid() {
       .grayscale()
       .raw()
       .toBuffer();
+    const corners = [raw[0], raw[39], raw[39 * 40], raw[39 * 40 + 39]];
+    const isDarkBg = corners.reduce((a, b) => a + b, 0) / 4 < 60;
     const grid = [];
     for (let y = 0; y < 40; y++) {
       const row = [];
       for (let x = 0; x < 40; x++) {
         const v = raw[y * 40 + x]; // 0 (black) .. 255 (white)
-        // Plain light background (> 232) -> level 0 (empty)
-        if (v > 232) {
-          row.push(0);
+        if (isDarkBg) {
+          if (v < 25) {
+            row.push(0);
+          } else {
+            const level = Math.max(1, Math.min(6, Math.ceil(((v - 25) / 230) * 6)));
+            row.push(level);
+          }
         } else {
-          // Map 0..232 to 6..1 (darker = higher shade)
-          const level = Math.max(1, Math.min(6, Math.ceil(((232 - v) / 232) * 6)));
-          row.push(level);
+          // Plain light background (> 232) -> level 0 (empty)
+          if (v > 232) {
+            row.push(0);
+          } else {
+            const level = Math.max(1, Math.min(6, Math.ceil(((232 - v) / 232) * 6)));
+            row.push(level);
+          }
         }
       }
       grid.push(row);
